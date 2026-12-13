@@ -1,0 +1,8 @@
+keys/
+*.pem
+__pycache__/
+.idea/
+venv/
+.venv/
+package*.bin
+recu*.txt
